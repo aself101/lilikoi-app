@@ -1,0 +1,7 @@
+/node_modules
+.next
+.claude
+/claude-docs
+/ai-dev-docs
+.env
+.env.local
